@@ -1,20 +1,20 @@
 {
-  "name": "firefox_tab_extractor",
-  "package": "firefox-tab-extractor",
-  "version": "1.0.0",
-  "title": "مكتبة firefox_tab_extractor — مكتبة firefox_tab_extractor للغة APL للغة APL",
-  "description": "مكتبة firefox_tab_extractor للغة APL. كلمات عربية للغة APL تلف حزمة firefox_tab_extractor.",
-  "entry": "firefox_tab_extractor_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "firefox-tab-extractor"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "firefox_tab_extractor"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-firefox_tab_extractor"
+ "name": "firefox_tab_extractor",
+ "package": "firefox-tab-extractor",
+ "version": "1.0.0",
+ "title": "مكتبة firefox_tab_extractor للغة APL",
+ "description": "مكتبة firefox_tab_extractor للغة APL. كلمات عربية للغة APL تلف حزمة firefox_tab_extractor.",
+ "entry": "firefox_tab_extractor_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "firefox-tab-extractor"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "firefox_tab_extractor"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-firefox_tab_extractor"
 }
