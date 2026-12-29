@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة firefox_tab_extractor للغة APL
 
 مكتبة firefox_tab_extractor للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `firefox_tab_extractor`.
